@@ -1,0 +1,19 @@
+{
+  "site": "sample_app",
+  "scope": "我的地盘 → 我的日志",
+  "source": "用户提供的日历视图截图和填写日志需求",
+  "actions": [
+    {
+      "id": "worklog.calendar",
+      "label": "查看日志日历",
+      "effect": "read_only",
+      "tools": ["post_scworkplan_mycalendarjson"]
+    },
+    {
+      "id": "worklog.create",
+      "label": "填写并保存工作日志",
+      "effect": "write",
+      "tools": ["post_scworkplan_create", "post_scworkplan_edit"]
+    }
+  ]
+}

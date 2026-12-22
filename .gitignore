@@ -1,0 +1,11 @@
+.env.local
+.sessions/*
+!.sessions/.gitkeep
+specs/*
+!specs/.gitkeep
+catalog/*
+!catalog/.gitkeep
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
